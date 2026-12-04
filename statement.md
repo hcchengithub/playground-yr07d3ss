@@ -244,7 +244,9 @@ chatlkk -e : nokia2 ; s" D:\bugs\uud-3d.sqlite3" (ai-import) drop with-timeline 
 6. **路徑含有空白怎麼辦？**
    - 在 `chat>` 或 Forth 互動指令中請使用雙引號包住路徑，例如 `/ai-import "D:\My Bugs\uud log.sqlite3"` 或 `/ai-export --since 3d -o "D:\My Bugs\out.sqlite3"`。
 
+# The End
 
+---
 
 
 ╭─ 🪄 ChatLKK ──────────────────────────────────────────────────────────── Columbus │ gpt-6-luna ──╮
